@@ -8,18 +8,18 @@ Repo ini hanya berisi file rilis. Unduh versi terbaru dari halaman [Releases](ht
 
 | Sistem | File |
 |---|---|
-| Linux (x86_64) | `Whazapp_0.1.5_amd64.AppImage` |
-| Windows 10/11 (x64) | `Whazapp_0.1.5_x64-setup.exe` |
+| Linux (x86_64) | `Whazapp_0.1.6_amd64.AppImage` |
+| Windows 10/11 (x64) | `Whazapp_0.1.6_x64-setup.exe` |
 | Checksum | `SHA256SUMS` |
 
 **Linux:** jadikan AppImage bisa dijalankan, lalu buka.
 
 ```sh
-chmod +x Whazapp_0.1.5_amd64.AppImage
-./Whazapp_0.1.5_amd64.AppImage
+chmod +x Whazapp_0.1.6_amd64.AppImage
+./Whazapp_0.1.6_amd64.AppImage
 ```
 
-**Windows:** jalankan `Whazapp_0.1.5_x64-setup.exe` dan ikuti installer. Installer belum ditandatangani, jadi Windows SmartScreen bisa menampilkan peringatan. Pilih "More info", lalu "Run anyway".
+**Windows:** jalankan `Whazapp_0.1.6_x64-setup.exe` dan ikuti installer. Installer belum ditandatangani, jadi Windows SmartScreen bisa menampilkan peringatan. Pilih "More info", lalu "Run anyway".
 
 Setelah aplikasi terbuka, pindai kode QR dengan WhatsApp di ponsel, sama seperti WhatsApp Web.
 

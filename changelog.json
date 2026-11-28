@@ -1,5 +1,26 @@
 [
   {
+    "version": "0.1.6",
+    "date": "2026-11-28",
+    "changes": [
+      {
+        "category": "New features",
+        "items": [
+          "An account you have not opened for 5 minutes goes to sleep to free memory, and loads again when you open it. Accounts in a call, or using the camera or microphone, never sleep (Linux). Akun yang sedang tidur tidak menerima notifikasi pesan baru sampai akun itu dibuka lagi.",
+          "If an account crashes or stops responding, Whazapp reloads only that account; the others keep running. It waits until a call ends, tries at most 3 times in 5 minutes, then explains what to do (Linux)."
+        ]
+      },
+      {
+        "category": "Fixes and performance",
+        "items": [
+          "Settings, Chat lock and backup password checks run in the app itself instead of the settings page.",
+          "The blur button's choices are kept by the app, which tells the page what to blur; call windows still stay sharp (Linux).",
+          "Settings lists the keyboard shortcuts the app actually registers, and shows none on Windows, which has no app shortcuts."
+        ]
+      }
+    ]
+  },
+  {
     "version": "0.1.5",
     "date": "2026-11-16",
     "changes": [
