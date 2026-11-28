@@ -1,5 +1,33 @@
 [
   {
+    "version": "0.1.7",
+    "date": "2026-11-28",
+    "changes": [
+      {
+        "category": "New features",
+        "items": [
+          "Ctrl+B turns the Full screen blur of the open account on or off, the same choice as in the blur button (Linux).",
+          "Ctrl+L locks chats now. Without a Chat lock password it opens Settings > Privacy, like the Lock button (Linux).",
+          "Ctrl+Plus, Ctrl+Minus and Ctrl+0 zoom the open account from 50% to 200% in 10% steps; each account keeps its own zoom (Linux).",
+          "A Mute notifications button in the toolbar stops all notification pop-ups until you unmute; unread badges still update and the choice is kept after restart (Linux)."
+        ]
+      },
+      {
+        "category": "Interface",
+        "items": [
+          "Every toolbar button names its action, with its shortcut, in a tooltip and for screen readers.",
+          "The chat lock screen no longer has a Back to Home button; unlock to continue."
+        ]
+      },
+      {
+        "category": "Release and maintenance",
+        "items": [
+          "Every pull request to main runs the Rust tests and the release script tests on GitHub Actions."
+        ]
+      }
+    ]
+  },
+  {
     "version": "0.1.6",
     "date": "2026-11-28",
     "changes": [
