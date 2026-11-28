@@ -2,15 +2,15 @@
 
 Whazapp adalah aplikasi desktop untuk WhatsApp Web di Linux dan Windows. Satu jendela, sampai tiga akun WhatsApp, dan notifikasi desktop.
 
-Repo ini hanya berisi file rilis. Unduh versi terbaru dari halaman [Releases](https://github.com/azislamayuda/zWhazapp/releases/latest).
+Repo ini hanya berisi file rilis. Versi terbaru: [Whazapp 0.1.6](https://github.com/azislamayuda/zWhazapp/releases/tag/v0.1.6).
 
 ## Unduh
 
 | Sistem | File |
 |---|---|
-| Linux (x86_64) | `Whazapp_0.1.6_amd64.AppImage` |
-| Windows 10/11 (x64) | `Whazapp_0.1.6_x64-setup.exe` |
-| Checksum | `SHA256SUMS` |
+| Linux (x86_64) | [`Whazapp_0.1.6_amd64.AppImage`](https://github.com/azislamayuda/zWhazapp/releases/download/v0.1.6/Whazapp_0.1.6_amd64.AppImage) |
+| Windows 10/11 (x64) | [`Whazapp_0.1.6_x64-setup.exe`](https://github.com/azislamayuda/zWhazapp/releases/download/v0.1.6/Whazapp_0.1.6_x64-setup.exe) |
+| Checksum | [`SHA256SUMS`](https://github.com/azislamayuda/zWhazapp/releases/download/v0.1.6/SHA256SUMS) |
 
 **Linux:** jadikan AppImage bisa dijalankan, lalu buka.
 
@@ -19,7 +19,7 @@ chmod +x Whazapp_0.1.6_amd64.AppImage
 ./Whazapp_0.1.6_amd64.AppImage
 ```
 
-**Windows:** jalankan `Whazapp_0.1.6_x64-setup.exe` dan ikuti installer. Installer belum ditandatangani, jadi Windows SmartScreen bisa menampilkan peringatan. Pilih "More info", lalu "Run anyway".
+**Windows:** jalankan `Whazapp_0.1.6_x64-setup.exe` dan ikuti installer.
 
 Setelah aplikasi terbuka, pindai kode QR dengan WhatsApp di ponsel, sama seperti WhatsApp Web.
 
@@ -33,18 +33,22 @@ sha256sum -c SHA256SUMS
 
 Setiap file yang cocok ditandai `OK`. Kalau Anda hanya mengunduh satu installer, tambahkan `--ignore-missing`. Jangan pakai file yang hasilnya `FAILED`; unduh ulang.
 
-## Yang baru di 0.1.5
+## Fitur utama
 
-- Tombol blur melayang di halaman chat untuk menyamarkan isi pesan, daftar chat, gambar dan media, atau layar penuh. Pilihan disimpan per akun (Linux).
-- Cek update memverifikasi installer dengan `SHA256SUMS` lalu menyimpannya ke folder Unduhan. Aplikasi juga mengecek sendiri paling sering sekali per 24 jam.
-- Tombol aktif di toolbar lebih jelas dan tidak lagi bergaris tepi. Di Windows, tombol update pindah ke footer.
-- Perbaikan stabilitas.
-
-Daftar lengkap ada di catatan setiap rilis.
+- Sampai tiga akun WhatsApp terpisah: Whaz 1, Whaz 2, dan Whaz 3.
+- Akun yang tidak Anda buka selama 5 menit tidur untuk menghemat memori, lalu dimuat lagi saat dibuka. Akun yang sedang dalam panggilan atau memakai kamera atau mikrofon tidak pernah tidur (Linux).
+- Kalau satu akun crash atau tidak merespons, Whazapp memuat ulang akun itu saja. Pemulihan menunggu panggilan selesai, dan berhenti setelah 3 kali dalam 5 menit dengan pesan penjelasan (Linux).
+- Panggilan suara dan video di AppImage Linux.
+- Tombol blur di halaman chat untuk menyamarkan isi pesan, daftar chat, gambar dan media, atau layar penuh. Pilihan disimpan per akun (Linux).
+- Kunci chat dengan kata sandi pilihan Anda.
+- Shortcut keyboard: Ctrl+1/2/3 untuk pindah akun, Ctrl+, untuk Settings, Ctrl+R atau F5 untuk memuat ulang, Ctrl+Q untuk keluar (Linux).
+- Cek update otomatis paling sering sekali per 24 jam. Installer diperiksa dengan `SHA256SUMS` sebelum disimpan ke folder Unduhan.
 
 ## Catatan
 
-Whazapp adalah aplikasi komunitas dan tidak berafiliasi dengan WhatsApp atau Meta. WhatsApp adalah merek dagang milik pemiliknya.
+- Akun yang sedang tidur tidak menerima notifikasi pesan baru sampai akun itu dibuka lagi.
+- Di Windows, installer belum ditandatangani, jadi Windows SmartScreen bisa menampilkan peringatan. Pilih "More info", lalu "Run anyway".
+- Whazapp adalah aplikasi komunitas dan tidak berafiliasi dengan WhatsApp LLC atau Meta. WhatsApp adalah merek dagang milik pemiliknya.
 
 ## Lisensi
 
