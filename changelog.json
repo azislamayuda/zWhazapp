@@ -1,5 +1,32 @@
 [
   {
+    "version": "0.1.8",
+    "date": "2026-12-02",
+    "changes": [
+      {
+        "category": "Fitur baru",
+        "items": [
+          "Tooltip tombol akun di toolbar kini menunjukkan apakah akun aktif atau sedang tidur, ditambah jumlah pesan belum dibaca (Linux).",
+          "Whazapp membuka lagi akun yang terakhir dipakai saat aplikasi dibuka. Kalau slot akun itu belum pernah ditautkan, aplikasi mulai dari halaman Home.",
+          "Settings punya bagian Updates baru di urutan paling bawah, setelah About. Changelog pindah ke bagian ini.",
+          "Tombol Check for updates di Settings > Updates menjalankan pengecekan yang sama seperti tombol di footer, dengan pesan yang sama."
+        ]
+      },
+      {
+        "category": "Perbaikan dan perawatan",
+        "items": [
+          "Toolchain Rust naik ke 1.100.1 (lokal, Windows Docker, dan workflow rilis Windows); versi Rust minimum kini 1.100.",
+          "Dependensi Rust diperbarui ke rilis patch dan minor yang kompatibel (Tauri 2.12.7, Wry 0.57.4).",
+          "Kode khusus Linux tidak lagi ikut dikompilasi di Windows, dan tes Rust untuk Windows bisa dikompilasi lagi.",
+          "Notifikasi Windows memakai identitas aplikasi yang sama dengan bagian lain, bukan salinan sendiri.",
+          "Di Settings, judul, tombol Save changes, dan daftar bagian tetap di tempat; hanya isi di kanan yang di-scroll. Di jendela yang sangat pendek, seluruh halaman di-scroll seperti sebelumnya.",
+          "Teks keterangan, changelog, dan label akun di Settings lebih gelap sehingga mudah dibaca (kontras minimal 4,5:1 di mode terang dan gelap).",
+          "Teks di panel kanan Settings kini sama tajamnya dengan teks di kotak hijau (Linux AppImage), dan jarak antarbaris pengaturan lebih rapi."
+        ]
+      }
+    ]
+  },
+  {
     "version": "0.1.7",
     "date": "2026-11-28",
     "changes": [
