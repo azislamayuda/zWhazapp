@@ -283,9 +283,9 @@
     <div class="actions">
       <a class="button" href="#unduh">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19h14"/></svg>
-        <span data-i18n="hero.download">Unduh versi <span data-version>0.1.7</span></span>
+        <span data-i18n="hero.download">Unduh versi <span data-version>0.1.8</span></span>
       </a>
-      <a data-link="releases" href="https://github.com/azislamayuda/zWhazapp/releases/tag/v0.1.7" data-i18n="hero.notes">Lihat catatan rilis</a>
+      <a data-link="releases" href="https://github.com/azislamayuda/zWhazapp/releases/tag/v0.1.8" data-i18n="hero.notes">Lihat catatan rilis</a>
     </div>
     <p class="built" data-i18n="hero.built">Dibangun dengan <a href="#rust">Rust</a> dan Tauri 2.</p>
   </div>
@@ -360,37 +360,36 @@
 
   <section id="unduh" aria-labelledby="unduh-judul">
     <div class="wrap">
-      <h2 id="unduh-judul" data-reveal data-i18n="dl.title">Unduh Whazapp <span data-version>0.1.7</span></h2>
-      <p class="section-intro" data-i18n="dl.next">Rilis 0.1.8 sedang disiapkan. Sampai rilis itu terbit, tombol di bawah mengunduh rilis terbaru yang sudah ada.</p>
+      <h2 id="unduh-judul" data-reveal data-i18n="dl.title">Unduh Whazapp <span data-version>0.1.8</span></h2>
       <div class="downloads">
         <div class="download" data-reveal style="--d:1">
           <div class="download-head"><span class="icon"><svg aria-hidden="true"><use href="#i-linux"/></svg></span><h3>Linux</h3></div>
-          <p class="file" data-file="appimage">Whazapp_0.1.7_amd64.AppImage</p>
+          <p class="file" data-file="appimage">Whazapp_0.1.8_amd64.AppImage</p>
           <p class="note" data-i18n="dl.linux">Untuk Linux x86_64. Jadikan file bisa dijalankan dengan <code>chmod +x</code>, lalu buka.</p>
-          <a class="button" data-link="appimage" href="https://github.com/azislamayuda/zWhazapp/releases/download/v0.1.7/Whazapp_0.1.7_amd64.AppImage">
+          <a class="button" data-link="appimage" href="https://github.com/azislamayuda/zWhazapp/releases/download/v0.1.8/Whazapp_0.1.8_amd64.AppImage">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19h14"/></svg>
             <span data-i18n="dl.appimage">Unduh AppImage</span>
           </a>
         </div>
         <div class="download" data-reveal style="--d:2">
           <div class="download-head"><span class="icon"><svg aria-hidden="true"><use href="#i-windows"/></svg></span><h3>Windows</h3></div>
-          <p class="file" data-file="exe">Whazapp_0.1.7_x64-setup.exe</p>
+          <p class="file" data-file="exe">Whazapp_0.1.8_x64-setup.exe</p>
           <p class="note" data-i18n="dl.windows">Untuk Windows 10 dan 11, 64-bit.</p>
-          <a class="button" data-link="exe" href="https://github.com/azislamayuda/zWhazapp/releases/download/v0.1.7/Whazapp_0.1.7_x64-setup.exe">
+          <a class="button" data-link="exe" href="https://github.com/azislamayuda/zWhazapp/releases/download/v0.1.8/Whazapp_0.1.8_x64-setup.exe">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19h14"/></svg>
             <span data-i18n="dl.exe">Unduh setup.exe</span>
           </a>
           <p class="note" data-i18n="dl.unsigned">Installer ini belum ditandatangani, jadi Windows SmartScreen mungkin menampilkan peringatan. Pilih More info lalu Run anyway.</p>
         </div>
       </div>
-      <p class="all-releases"><a data-link="releases" href="https://github.com/azislamayuda/zWhazapp/releases/tag/v0.1.7" data-i18n="dl.all">Semua file dan catatan rilis di GitHub</a></p>
+      <p class="all-releases"><a data-link="releases" href="https://github.com/azislamayuda/zWhazapp/releases/tag/v0.1.8" data-i18n="dl.all">Semua file dan catatan rilis di GitHub</a></p>
     </div>
   </section>
 
   <section class="verify" id="verifikasi" aria-labelledby="verifikasi-judul">
     <div class="wrap">
       <h2 id="verifikasi-judul" data-reveal data-i18n="verify.title">Periksa file yang diunduh</h2>
-      <p class="section-intro" data-i18n="verify.intro">Unduh <a data-link="sums" href="https://github.com/azislamayuda/zWhazapp/releases/download/v0.1.7/SHA256SUMS">SHA256SUMS</a> ke folder yang sama dengan installer, lalu jalankan di Linux:</p>
+      <p class="section-intro" data-i18n="verify.intro">Unduh <a data-link="sums" href="https://github.com/azislamayuda/zWhazapp/releases/download/v0.1.8/SHA256SUMS">SHA256SUMS</a> ke folder yang sama dengan installer, lalu jalankan di Linux:</p>
       <pre data-reveal style="--d:1"><code>sha256sum -c SHA256SUMS</code></pre>
       <p data-i18n="verify.ok">Setiap file yang utuh ditandai <code>OK</code>. Kalau Anda hanya mengunduh satu installer, tambahkan <code>--ignore-missing</code>.</p>
       <p data-i18n="verify.failed">Kalau hasilnya <code>FAILED</code>, hapus file itu dan unduh ulang.</p>
@@ -428,11 +427,11 @@
 <script>
   // Edit this block for each release; every link and version label on the page reads from it.
   const RELEASE = {
-    version: '0.1.7',
-    releases: 'https://github.com/azislamayuda/zWhazapp/releases/tag/v0.1.7',
-    appimage: 'https://github.com/azislamayuda/zWhazapp/releases/download/v0.1.7/Whazapp_0.1.7_amd64.AppImage',
-    exe: 'https://github.com/azislamayuda/zWhazapp/releases/download/v0.1.7/Whazapp_0.1.7_x64-setup.exe',
-    sums: 'https://github.com/azislamayuda/zWhazapp/releases/download/v0.1.7/SHA256SUMS',
+    version: '0.1.8',
+    releases: 'https://github.com/azislamayuda/zWhazapp/releases/tag/v0.1.8',
+    appimage: 'https://github.com/azislamayuda/zWhazapp/releases/download/v0.1.8/Whazapp_0.1.8_amd64.AppImage',
+    exe: 'https://github.com/azislamayuda/zWhazapp/releases/download/v0.1.8/Whazapp_0.1.8_x64-setup.exe',
+    sums: 'https://github.com/azislamayuda/zWhazapp/releases/download/v0.1.8/SHA256SUMS',
   };
   const fillRelease = () => {
     for (const el of document.querySelectorAll('[data-link]')) el.href = RELEASE[el.dataset.link];
@@ -504,7 +503,6 @@
     'dl.exe': 'Download setup.exe',
     'dl.unsigned': 'This installer is not signed yet, so Windows SmartScreen may show a warning. Choose More info, then Run anyway.',
     'dl.all': 'All files and release notes on GitHub',
-    'dl.next': 'Release 0.1.8 is being prepared. Until it is out, the buttons below download the latest published release.',
     'verify.title': 'Check your download',
     'verify.intro': 'Download <a data-link="sums" href="#">SHA256SUMS</a> into the same folder as the installer, then run on Linux:',
     'verify.ok': 'Each intact file is marked <code>OK</code>. If you downloaded only one installer, add <code>--ignore-missing</code>.',

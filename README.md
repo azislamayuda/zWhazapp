@@ -2,28 +2,24 @@
 
 Whazapp adalah aplikasi desktop untuk WhatsApp Web di Linux dan Windows. Satu jendela, sampai tiga akun WhatsApp, dan notifikasi desktop.
 
-Repo ini hanya berisi file rilis.
-
-**Rilis 0.1.8 sedang disiapkan.** File 0.1.8 belum bisa diunduh. Sampai rilis itu terbit, unduh versi yang sudah ada di [halaman rilis terbaru](https://github.com/azislamayuda/zWhazapp/releases/latest).
+Repo ini hanya berisi file rilis. Versi terbaru: [Whazapp 0.1.8](https://github.com/azislamayuda/zWhazapp/releases/tag/v0.1.8).
 
 ## Unduh
 
-Buka [rilis terbaru](https://github.com/azislamayuda/zWhazapp/releases/latest) dan pilih file untuk sistem Anda:
-
 | Sistem | File |
 |---|---|
-| Linux (x86_64) | `Whazapp_<versi>_amd64.AppImage` |
-| Windows 10/11 (x64) | `Whazapp_<versi>_x64-setup.exe` |
-| Checksum | `SHA256SUMS` |
+| Linux (x86_64) | [`Whazapp_0.1.8_amd64.AppImage`](https://github.com/azislamayuda/zWhazapp/releases/download/v0.1.8/Whazapp_0.1.8_amd64.AppImage) |
+| Windows 10/11 (x64) | [`Whazapp_0.1.8_x64-setup.exe`](https://github.com/azislamayuda/zWhazapp/releases/download/v0.1.8/Whazapp_0.1.8_x64-setup.exe) |
+| Checksum | [`SHA256SUMS`](https://github.com/azislamayuda/zWhazapp/releases/download/v0.1.8/SHA256SUMS) |
 
-**Linux:** jadikan AppImage bisa dijalankan, lalu buka. Ganti `<versi>` dengan nomor versi file yang Anda unduh.
+**Linux:** jadikan AppImage bisa dijalankan, lalu buka.
 
 ```sh
-chmod +x Whazapp_<versi>_amd64.AppImage
-./Whazapp_<versi>_amd64.AppImage
+chmod +x Whazapp_0.1.8_amd64.AppImage
+./Whazapp_0.1.8_amd64.AppImage
 ```
 
-**Windows:** jalankan `Whazapp_<versi>_x64-setup.exe` dan ikuti installer.
+**Windows:** jalankan `Whazapp_0.1.8_x64-setup.exe` dan ikuti installer.
 
 Setelah aplikasi terbuka, pindai kode QR dengan WhatsApp di ponsel, sama seperti WhatsApp Web.
 
