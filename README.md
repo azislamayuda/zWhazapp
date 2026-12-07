@@ -2,24 +2,24 @@
 
 Whazapp adalah aplikasi desktop untuk WhatsApp Web di Linux dan Windows. Satu jendela, sampai tiga akun WhatsApp, dan notifikasi desktop.
 
-Repo ini hanya berisi file rilis. Versi terbaru: [Whazapp 0.1.8](https://github.com/azislamayuda/zWhazapp/releases/tag/v0.1.8).
+Repo ini hanya berisi file rilis. Versi terbaru: [Whazapp 0.1.9](https://github.com/azislamayuda/zWhazapp/releases/tag/v0.1.9).
 
 ## Unduh
 
 | Sistem | File |
 |---|---|
-| Linux (x86_64) | [`Whazapp_0.1.8_amd64.AppImage`](https://github.com/azislamayuda/zWhazapp/releases/download/v0.1.8/Whazapp_0.1.8_amd64.AppImage) |
-| Windows 10/11 (x64) | [`Whazapp_0.1.8_x64-setup.exe`](https://github.com/azislamayuda/zWhazapp/releases/download/v0.1.8/Whazapp_0.1.8_x64-setup.exe) |
-| Checksum | [`SHA256SUMS`](https://github.com/azislamayuda/zWhazapp/releases/download/v0.1.8/SHA256SUMS) |
+| Linux (x86_64) | [`Whazapp_0.1.9_amd64.AppImage`](https://github.com/azislamayuda/zWhazapp/releases/download/v0.1.9/Whazapp_0.1.9_amd64.AppImage) |
+| Windows 10/11 (x64) | [`Whazapp_0.1.9_x64-setup.exe`](https://github.com/azislamayuda/zWhazapp/releases/download/v0.1.9/Whazapp_0.1.9_x64-setup.exe) |
+| Checksum | [`SHA256SUMS`](https://github.com/azislamayuda/zWhazapp/releases/download/v0.1.9/SHA256SUMS) |
 
 **Linux:** jadikan AppImage bisa dijalankan, lalu buka.
 
 ```sh
-chmod +x Whazapp_0.1.8_amd64.AppImage
-./Whazapp_0.1.8_amd64.AppImage
+chmod +x Whazapp_0.1.9_amd64.AppImage
+./Whazapp_0.1.9_amd64.AppImage
 ```
 
-**Windows:** jalankan `Whazapp_0.1.8_x64-setup.exe` dan ikuti installer.
+**Windows:** jalankan `Whazapp_0.1.9_x64-setup.exe` dan ikuti installer.
 
 Setelah aplikasi terbuka, pindai kode QR dengan WhatsApp di ponsel, sama seperti WhatsApp Web.
 
@@ -35,7 +35,14 @@ Setiap file yang cocok ditandai `OK`. Kalau Anda hanya mengunduh satu installer,
 
 ## Fitur utama
 
-Baru di 0.1.8:
+Baru di 0.1.9 (perbaikan dan perawatan, tanpa fitur baru):
+
+- Tauri naik ke 2.13 dan gtk-rs ke 0.19 (webkit2gtk 3.1, libappindicator 0.10).
+- Dependensi transitif diperbarui ke rilis patch.
+- Kode update lebih sederhana: enum Theme didefinisikan satu kali, dan Linux serta Windows memakai satu fungsi yang sama untuk mengunduh update.
+- Tidak ada perubahan lain yang terlihat oleh pengguna.
+
+Dari 0.1.8:
 
 - Tooltip tombol akun di toolbar menunjukkan apakah akun aktif atau sedang tidur, ditambah jumlah pesan belum dibaca (Linux).
 - Whazapp membuka lagi akun yang terakhir dipakai. Kalau slot akun itu belum pernah ditautkan, aplikasi mulai dari halaman Home.
